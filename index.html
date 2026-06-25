@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>e-Pupuk Tani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero">
+  <div class="overlay">
+    <h1>🌾 e-Pupuk Tani</h1>
+    <p>Sistem Informasi Rekomendasi Pemupukan Tanaman Pangan</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Rekomendasi Pemupukan</h2>
+    <label>Jenis Tanaman</label>
+    <select id="tanaman">
+      <option value="padi">🌾 Padi</option>
+      <option value="jagung">🌽 Jagung</option>
+      <option value="kedelai">🫘 Kedelai</option>
+    </select>
+
+    <label>Luas Lahan (ha)</label>
+    <input type="number" id="luas" value="1" min="1">
+
+    <button onclick="hitung()">Lihat Rekomendasi</button>
+
+    <div id="hasil" class="hasil"></div>
+  </div>
+
+  <div class="card">
+    <h2>Manfaat Sistem</h2>
+    <ul>
+      <li>Menentukan jenis pupuk yang tepat</li>
+      <li>Mengurangi kesalahan pemupukan</li>
+      <li>Meningkatkan efisiensi penggunaan pupuk</li>
+      <li>Membantu meningkatkan hasil panen</li>
+    </ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
